@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+data/uploads/*
+!data/uploads/.gitkeep
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+data/generated_ppts/*
+!data/generated_ppts/.gitkeep
+data/usage_log.db
+.streamlit/secrets.toml
